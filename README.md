@@ -4,13 +4,13 @@
 
 <br>
 
-<a href="https://github.com/soleynn">
+<a href="https://github.com/solyra-ix">
   <img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=600&size=22&duration=3500&pause=800&color=FF8FAB&center=true&vCenter=true&width=520&height=55&lines=henlo+i+am+lyra+%E2%99%A1;rust+%26+c%2B%2B+enjoyer;python%2C+ts+%2B+react+too;i+enjoy+video+game+soundtracks+%E2%99%AB" alt="typing intro" />
 </a>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=soleynn&label=visitors&color=ffb6c1&style=flat-square" alt="visitors" />
+<img src="https://komarev.com/ghpvc/?username=solyra-ix&label=visitors&color=ffb6c1&style=flat-square" alt="visitors" />
 
 </div>
 
@@ -94,11 +94,11 @@
 
 ### ⋆ ˚｡⋆ &nbsp; my stats &nbsp; ⋆ ˚｡⋆
 
-<img src="https://github-readme-stats.vercel.app/api?username=soleynn&show_icons=true&hide_border=false&title_color=FF8FAB&icon_color=C8A2E8&text_color=9C8AA5&bg_color=FFF0F5&border_color=FFC9DE&border_radius=15" alt="stats" width="480" />
+<img src="https://github-readme-stats.vercel.app/api?username=solyra-ix&show_icons=true&hide_border=false&title_color=FF8FAB&icon_color=C8A2E8&text_color=9C8AA5&bg_color=FFF0F5&border_color=FFC9DE&border_radius=15" alt="stats" width="480" />
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=soleynn&theme=default&hide_border=false&background=FFF0F5&border=FFC9DE&ring=FF8FAB&fire=FF8FAB&currStreakLabel=C8A2E8&sideLabels=9C8AA5&dates=B9A8C2&currStreakNum=FF8FAB&sideNums=FF8FAB&radius=15" alt="streak" width="480" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=solyra-ix&theme=default&hide_border=false&background=FFF0F5&border=FFC9DE&ring=FF8FAB&fire=FF8FAB&currStreakLabel=C8A2E8&sideLabels=9C8AA5&dates=B9A8C2&currStreakNum=FF8FAB&sideNums=FF8FAB&radius=15" alt="streak" width="480" />
 
 </div>
 
@@ -109,9 +109,9 @@
 ### 🐍 &nbsp; snek &nbsp; 🐍
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soleynn/soleynn/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/soleynn/soleynn/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/soleynn/soleynn/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solyra-ix/solyra-ix/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/solyra-ix/solyra-ix/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/solyra-ix/solyra-ix/output/github-snake.svg" />
 </picture>
 
 <br><br>
